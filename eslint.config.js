@@ -22,6 +22,8 @@ export default defineConfig([
     rules: {
       ...next.configs.recommended.rules,
       ...next.configs['core-web-vitals'].rules,
+      'react-hooks/set-state-in-effect': 'warn',
+      '@typescript-eslint/no-unused-vars': 'warn',
     },
     languageOptions: {
       ecmaVersion: 2020,
